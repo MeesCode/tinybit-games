@@ -4,8 +4,8 @@ Just the games: TinyBit cartridges (`.tb.png`) shared by the TinyBit front ends
 on multiple platforms. There is no code in this repository.
 
 Each cartridge is a PNG that contains the game's script, spritesheet and cover.
-Open one in the [TinyBit](https://github.com/MeesCode/TinyBit-lib) editor to
-see or change it.
+Open one in the [TinyBit editor](https://github.com/MeesCode/tinybit-wasm) to
+see or change it. The engine is [tinybit-lib](https://github.com/MeesCode/tinybit-lib).
 
 | Cartridge | |
 | --- | --- |
@@ -19,7 +19,7 @@ see or change it.
 
 This repository is a git submodule of:
 
-* [TinyBit](https://github.com/MeesCode/TinyBit) (SDL2, desktop): `games/`
+* [tinybit-sdl](https://github.com/MeesCode/tinybit-sdl) (SDL2, desktop): `games/`
 * [tinybit-wasm](https://github.com/MeesCode/tinybit-wasm) (browser): `editor/src/cartridges/`
 * [tinybit-miyoo](https://github.com/MeesCode/tinybit-miyoo) (Miyoo Mini+, Onion OS): `games/`
 
